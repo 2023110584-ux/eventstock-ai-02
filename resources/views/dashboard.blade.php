@@ -52,7 +52,7 @@
             <article class="module-card">
                 <h3>Reservas y Bloqueos (Sprint 3)</h3>
                 <p>Retención temporal de 10 minutos y confirmación de eventos.</p>
-                <span style="font-size:0.8rem; color:#888;">Próximo módulo (HU-01 / HU-10)</span>
+                <a href="{{ url('/reservas') }}" class="button hero-button">Gestionar reservas</a>
             </article>
 
             <article class="module-card">
