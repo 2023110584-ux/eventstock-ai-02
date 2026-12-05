@@ -46,7 +46,7 @@
             <article class="module-card">
                 <h3>Catálogo y Stock (Sprint 2)</h3>
                 <p>Control de mobiliario, decoración, entradas y salidas de almacén.</p>
-                <span style="font-size:0.8rem; color:#888;">Próximo módulo (HU-09 / HU-02)</span>
+                <a href="{{ url('/inventario') }}" class="button hero-button">Abrir inventario</a>
             </article>
 
             <article class="module-card">
