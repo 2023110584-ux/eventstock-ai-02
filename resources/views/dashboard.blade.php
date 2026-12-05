@@ -58,7 +58,9 @@
             <article class="module-card">
                 <h3>Mermas y Analítica IA (Sprints 4-5)</h3>
                 <p>Registro de pérdidas, alertas mínimas y proyección de consumo.</p>
-                <span style="font-size:0.8rem; color:#888;">Próximo módulo (HU-11 / HU-12)</span>
+                <div style="display:flex; gap:0.5rem; flex-wrap:wrap;">
+                <a href="{{ url('/mermas') }}" class="button hero-button">Mermas y alertas</a>
+                </div>
             </article>
         </div>
     </main>
